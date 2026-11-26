@@ -1,32 +1,26 @@
-#include <iostream>
-#include <string>
 
-using namespace std;
+// FICHA DE TRABALHO 1 - UC 000606 00607
 
-// CONSTRUÇÃO DE UM MENU DE OPÇÕES COM REPETIÇÃO E CONDIÇÃO - FICHA DE TRABALHO 1 UC 00606 - 00607
+// Exercício 1: Calculadora de soma
 
-int main(void) {
-    int op;
-    int qtd;
-    int numero;
+#include <iostream> // ALTERAÇÃO: substitui #include <stdio.h>
 
-    string nome;
+using namespace std; // Permite utilizar cout e cin sem std::
 
-    double preco;
-    double num1, num2;
+int main() {
 
-    do {
-        cout << "\n================" << endl;
-        cout << "      MENU PRINCIPAL   " << endl;
-        cout << "================" << endl;
+    int num1, num2, soma; // Declarar as variáveis
 
-        cout << " 1 - Apresentar saudação" << endl;
-        cout << " 2 - Calcular encomenda" << endl;
-        cout << " 3 - Somar dois numeros" << endl;
-        cout << " 4 - Apresentar tabuada" << endl;
-        cout << " 0 - Sair" << endl;
+    cout << "Introduza o primeiro numero: "; // ALTERAÇÃO: printf passa a cout
+    cin >> num1; // ALTERAÇÃO: scanf passa a cin (sem %d e sem &)
 
-        cout << "Opção: ";
-        cin >> op;
+    cout << "Introduza o segundo numero: ";
+    cin >> num2;
 
-        if (op == 1) {
+    soma = num1 + num2; // Calcular a soma dos dois números
+
+    cout << "Resultado da soma: " << soma << endl;
+    // ALTERAÇÃO: cout substitui printf e não precisamos de %d
+
+    return 0;
+}
